@@ -153,4 +153,3 @@ The frontend will automatically communicate with the backend running on
 
 ## Admin Page
 <img width="1886" height="854" alt="Screenshot 2025-09-05 135311" src="https://github.com/user-attachments/assets/1de5dff2-7742-4096-9df2-b90f1875387a" />
-
